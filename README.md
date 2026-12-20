@@ -90,4 +90,4 @@ computing, hardware-software integration and Edge AI.
 ## 🤝 Connect With Me
 
 - LinkedIn: [Harsha Gowda T B](https://www.linkedin.com/in/harshagowdatb/)
-- GitHub: [HarshaGowdaTB](https://github.com/HarshaGowdaTB)
+- GitHub: [HarshaGowdaTB](https://github.com/harshatb)
